@@ -15,9 +15,9 @@ include(KDECompilerSettings NO_POLICY_SCOPE)
 find_package(Qt6 6.4 REQUIRED COMPONENTS Core Widgets)
 find_package(KF6 6.0 REQUIRED COMPONENTS CoreAddons I18n Runner KCMUtils)
 
-# Use Qt's standard plugin tree so QCoreApplication can discover the runner
-# when QT_PLUGIN_PATH includes ~/.local/lib/qt6/plugins.
-set(KDE_INSTALL_PLUGINDIR "lib/qt6/plugins")
+# Plugins are installed into the system Qt plugin tree (KDEInstallDirs picks the
+# right location, e.g. /usr/lib/qt6/plugins on Arch), which Qt searches by default.
+# No QT_PLUGIN_PATH or login-time environment script is needed.
 
 kcoreaddons_add_plugin(scrivener_runner
     SOURCES src/krunnerplugin.cpp
@@ -65,6 +65,9 @@ if(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/po")
     ki18n_install(po)
 endif()
 
+# Default configuration, shipped as a reference copy. The plugin itself reads and
+# writes the per-user file ~/.config/scrivener-runner/config.json.
 install(FILES config/config.json
-    DESTINATION "share/scrivener-search-plugin"
+    DESTINATION "${KDE_INSTALL_DATADIR}/scrivener-search-plugin"
 )
+

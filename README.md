@@ -13,15 +13,37 @@
 
 ## 安装
 
+### Arch Linux（AUR）
+
 ```bash
-chmod +x install.sh
-./install.sh
+yay -S krunner-scrivener      # 或 paru -S krunner-scrivener
 ```
 
-安装器将插件放在 `~/.local/lib/qt6/plugins/kf6/krunner/`，并创建 Plasma 登录环境脚本，将 `~/.local/lib/qt6/plugins` 加入 `QT_PLUGIN_PATH`。
+手动构建：
 
-首次安装或更新插件后，请注销并重新登录 Plasma。
-Plasma 的环境脚本在登录时载入，单独重启 KRunner 不会更新现有 Plasma 会话的环境变量。
+```bash
+git clone https://aur.archlinux.org/krunner-scrivener.git
+cd krunner-scrivener
+makepkg -si
+```
+
+插件安装到系统目录 `/usr/lib/qt6/plugins/kf6/krunner/`，设置对话框插件在其下的 `kcms/` 中。系统目录在 Qt 的默认搜索路径内，**不需要** `QT_PLUGIN_PATH` 或环境脚本。
+
+安装或更新后重启 KRunner 即可，无需注销：
+
+```bash
+kquitapp6 krunner
+```
+
+### 从源码构建
+
+```bash
+cmake -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr
+cmake --build build
+sudo cmake --install build
+```
+
+依赖：`extra-cmake-modules`、`qt6-base`、`kcoreaddons`、`ki18n`、`krunner`、`kcmutils`。
 
 ## 设置对话框
 
@@ -47,7 +69,7 @@ Plasma 的环境脚本在登录时载入，单独重启 KRunner 不会更新现�
 
 ## 测试与诊断
 
-重新登录后，按 `Alt+Space` 输入 `scrivener`。
+安装后重启 KRunner，按 `Alt+Space` 输入 `scrivener`。
 
 ```bash
 ./scripts/check.sh
@@ -57,16 +79,16 @@ Plasma 的环境脚本在登录时载入，单独重启 KRunner 不会更新现�
 
 ```bash
 kquitapp6 krunner
-QT_PLUGIN_PATH="$HOME/.local/lib/qt6/plugins" QT_DEBUG_PLUGINS=1 krunner 2>&1 | tee /tmp/scrivener-krunner.log
+QT_DEBUG_PLUGINS=1 krunner 2>&1 | tee /tmp/scrivener-krunner.log
 ```
 
 ## 卸载
 
 ```bash
-./install.sh --uninstall
+sudo pacman -Rns krunner-scrivener
 ```
 
-卸载会删除插件和环境脚本，但保留用户配置文件。
+卸载只删除系统文件，不会动用户配置 `~/.config/scrivener-runner/config.json`，需要的话请手动删除。
 
 ## 可选：使用 Baloo 文件索引搜索 `.scrivx`
 
