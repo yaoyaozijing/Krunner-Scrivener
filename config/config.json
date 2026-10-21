@@ -1,0 +1,17 @@
+{
+  "settings_file": "",
+  "scrivener_command": "",
+  "open_target": "scrivx",
+  "launch_command": "",
+  "include_missing": false,
+  "max_results": 15,
+  "search_indexed_scrivx": false,
+  "trigger_keywords": [
+    "scrivener",
+    "scriv"
+  ],
+  "include_favorites": true,
+  "include_recent": true,
+  "index_cache_seconds": 30,
+  "show_reveal_action": true
+}

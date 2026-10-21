@@ -1,0 +1,206 @@
+# Translations for the Scrivener KRunner search plugin (MIT).
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: scrivener-search-plugin 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-21 10:12+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/krunnerplugin.cpp:407
+msgid "Search Scrivener favorite and recent projects"
+msgstr ""
+
+#: src/krunnerplugin.cpp:408
+msgid "Search Scrivener projects by name"
+msgstr ""
+
+#: src/krunnerplugin.cpp:438
+msgctxt "@item search result source"
+msgid "★ Favorite"
+msgstr ""
+
+#: src/krunnerplugin.cpp:440
+msgctxt "@item search result source"
+msgid "File index"
+msgstr ""
+
+#: src/krunnerplugin.cpp:441
+msgctxt "@item search result source"
+msgid "Recent"
+msgstr ""
+
+#: src/krunnerplugin.cpp:443
+msgid "Scrivener Projects"
+msgstr ""
+
+#: src/krunnerplugin.cpp:450
+msgid "Show in File Manager"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:157
+msgid "Cannot write the config file: %1"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:162
+msgid "Saving failed: %1"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:211
+msgctxt "@title:group"
+msgid "Project sources"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:218
+msgctxt "@action:button"
+msgid "Browse…"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:222
+msgctxt "@label:textbox"
+msgid "Scrivener settings file:"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:223
+msgid ""
+"Leave empty to use the default location. The FavoriteProjects and Recent "
+"entries of this file are read."
+msgstr ""
+
+#: src/kcm_scrivener.cpp:225
+msgctxt "@option:check"
+msgid "Include favorite projects"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:226
+msgctxt "@option:check"
+msgid "Include recent projects"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:227
+msgctxt "@option:check"
+msgid "Show projects that no longer exist (broken paths)"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:234
+msgctxt "@title:group"
+msgid "Search"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:240
+msgctxt "@label:textbox"
+msgid "Trigger keywords:"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:241
+msgid ""
+"Separate with commas. Typing only a keyword lists all favorite and recent "
+"projects; \"keyword name\" searches by project name."
+msgstr ""
+
+#: src/kcm_scrivener.cpp:245
+msgctxt "@label:spinbox"
+msgid "Maximum number of results:"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:249
+msgctxt "@title:group"
+msgid "File index (Baloo)"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:252
+msgctxt "@option:check"
+msgid "Also search .scrivx projects in the Baloo file index"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:257
+msgctxt "@item:valuesuffix short for seconds"
+msgid " s"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:258
+msgctxt "@item special spinbox value"
+msgid "No cache"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:259
+msgctxt "@label:spinbox"
+msgid "Cache index results for:"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:264
+msgid ""
+"baloosearch was found. The index is only queried when a specific project "
+"name is typed."
+msgstr ""
+
+#: src/kcm_scrivener.cpp:265
+msgid ""
+"baloosearch6 / baloosearch was not found. Install baloo first; without it "
+"this option has no effect."
+msgstr ""
+
+#: src/kcm_scrivener.cpp:269
+msgctxt "@title:group"
+msgid "Opening projects"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:273
+msgctxt "@item:inlistbox"
+msgid "Project file (.scrivx)"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:274
+msgctxt "@item:inlistbox"
+msgid "Project folder (.scriv)"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:275
+msgctxt "@label:listbox"
+msgid "Target passed to Scrivener:"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:279
+msgid "Auto-detect (.desktop file or scrivener in PATH)"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:280
+msgctxt "@label:textbox"
+msgid "Scrivener command:"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:284
+msgid "e.g. env QT_QPA_PLATFORM=xcb {cmd} {path}"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:285
+msgctxt "@label:textbox"
+msgid "Custom launch command:"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:286
+msgid ""
+"Placeholders: {cmd} (the Scrivener command above), {path} (the target to "
+"open), {project} (the project folder). If empty, the Scrivener command is "
+"run directly; if none is available, xdg-open is used."
+msgstr ""
+
+#: src/kcm_scrivener.cpp:288
+msgctxt "@option:check"
+msgid "Offer a \"Show in file manager\" action on results"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:302
+msgctxt "@title:window"
+msgid "Select Scrivener Settings File"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:303
+msgid "Config files (*.conf *.ini);;All files (*)"
+msgstr ""

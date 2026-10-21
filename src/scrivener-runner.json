@@ -1,0 +1,16 @@
+{
+    "KPlugin": {
+        "Id": "scrivener_runner",
+        "Name": "Scrivener Projects",
+        "Description": "Search Scrivener projects from favorites, recent list, and optional Baloo index",
+        "EnabledByDefault": true,
+        "Icon": "accessories-text-editor",
+        "License": "MIT",
+        "Version": "0.1.0",
+        "Name[zh_CN]": "Scrivener 项目",
+        "Name[ja]": "Scrivener プロジェクト",
+        "Description[zh_CN]": "从收藏、最近列表和可选的 Baloo 索引中搜索 Scrivener 项目",
+        "Description[ja]": "お気に入り、最近の項目、および任意の Baloo インデックスから Scrivener プロジェクトを検索"
+    },
+    "X-KDE-ConfigModule": "kf6/krunner/kcms/kcm_krunner_scrivener"
+}
