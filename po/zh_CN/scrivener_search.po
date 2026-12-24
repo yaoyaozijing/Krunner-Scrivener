@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: scrivener-search-plugin 0.1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-21 10:12+0000\n"
+"POT-Creation-Date: 2026-12-25 05:25+0900\n"
 "PO-Revision-Date: 2026-10-21 00:00+0000\n"
 "Last-Translator: \n"
 "Language-Team: Chinese (Simplified)\n"
@@ -14,196 +14,301 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: src/krunnerplugin.cpp:407
+#: src/krunnerplugin.cpp:380
+#, kde-format
 msgid "Search Scrivener favorite and recent projects"
 msgstr "搜索 Scrivener 收藏与最近项目"
 
-#: src/krunnerplugin.cpp:408
+#: src/krunnerplugin.cpp:381
+#, kde-format
 msgid "Search Scrivener projects by name"
 msgstr "按名称搜索 Scrivener 项目"
 
-#: src/krunnerplugin.cpp:438
+#: src/krunnerplugin.cpp:411
+#, kde-format
 msgctxt "@item search result source"
 msgid "★ Favorite"
 msgstr "★ 收藏"
 
-#: src/krunnerplugin.cpp:440
+#: src/krunnerplugin.cpp:413
+#, kde-format
 msgctxt "@item search result source"
 msgid "File index"
 msgstr "文件索引"
 
-#: src/krunnerplugin.cpp:441
+#: src/krunnerplugin.cpp:414
+#, kde-format
 msgctxt "@item search result source"
 msgid "Recent"
 msgstr "最近"
 
-#: src/krunnerplugin.cpp:443
-msgid "Scrivener Projects"
-msgstr "Scrivener 项目"
+#: src/krunnerplugin.cpp:419
+#, kde-format
+msgctxt "@title:group search results"
+msgid "Scrivener Favorites"
+msgstr "Scrivener 收藏"
 
-#: src/krunnerplugin.cpp:450
+#: src/krunnerplugin.cpp:422
+#, kde-format
+msgctxt "@title:group search results"
+msgid "Scrivener File Index"
+msgstr "Scrivener 文件索引"
+
+#: src/krunnerplugin.cpp:425
+#, kde-format
+msgctxt "@title:group search results"
+msgid "Scrivener Recent"
+msgstr "Scrivener 最近"
+
+#: src/krunnerplugin.cpp:434
+#, kde-format
 msgid "Show in File Manager"
 msgstr "在文件管理器中显示"
 
-#: src/kcm_scrivener.cpp:157
-msgid "Cannot write the config file: %1"
-msgstr "无法写入配置文件：%1"
-
-#: src/kcm_scrivener.cpp:162
+#: src/kcm_scrivener.cpp:161
+#, kde-format
 msgid "Saving failed: %1"
 msgstr "保存失败：%1"
 
-#: src/kcm_scrivener.cpp:211
+#: src/kcm_scrivener.cpp:212
+#, kde-format
 msgctxt "@title:group"
 msgid "Project sources"
 msgstr "项目来源"
 
+#: src/kcm_scrivener.cpp:217
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Scrivener settings file"
+msgstr "Scrivener 设置文件"
+
 #: src/kcm_scrivener.cpp:218
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Wine registry"
+msgstr "Wine 注册表"
+
+#: src/kcm_scrivener.cpp:219
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Read projects from:"
+msgstr "项目读取自："
+
+#: src/kcm_scrivener.cpp:225 src/kcm_scrivener.cpp:237
+#, kde-format
 msgctxt "@action:button"
 msgid "Browse…"
 msgstr "浏览…"
 
-#: src/kcm_scrivener.cpp:222
+#: src/kcm_scrivener.cpp:229
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Scrivener settings file:"
 msgstr "Scrivener 设置文件："
 
-#: src/kcm_scrivener.cpp:223
+#: src/kcm_scrivener.cpp:231
+#, kde-format
 msgid ""
 "Leave empty to use the default location. The FavoriteProjects and Recent "
 "entries of this file are read."
 msgstr "留空则使用默认位置。该文件中的 FavoriteProjects 与 Recent 会被读取。"
 
-#: src/kcm_scrivener.cpp:225
+#: src/kcm_scrivener.cpp:241
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Wine prefix:"
+msgstr "Wine 前缀："
+
+#: src/kcm_scrivener.cpp:246
+#, kde-format
 msgctxt "@option:check"
 msgid "Include favorite projects"
 msgstr "包含收藏项目"
 
-#: src/kcm_scrivener.cpp:226
+#: src/kcm_scrivener.cpp:247
+#, kde-format
 msgctxt "@option:check"
 msgid "Include recent projects"
 msgstr "包含最近项目"
 
-#: src/kcm_scrivener.cpp:227
+#: src/kcm_scrivener.cpp:248
+#, kde-format
 msgctxt "@option:check"
 msgid "Show projects that no longer exist (broken paths)"
 msgstr "显示已不存在的项目（路径失效）"
 
-#: src/kcm_scrivener.cpp:234
+#: src/kcm_scrivener.cpp:255
+#, kde-format
 msgctxt "@title:group"
 msgid "Search"
 msgstr "搜索"
 
-#: src/kcm_scrivener.cpp:240
+#: src/kcm_scrivener.cpp:261
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Trigger keywords:"
 msgstr "触发关键词："
 
-#: src/kcm_scrivener.cpp:241
+#: src/kcm_scrivener.cpp:262
+#, kde-format
 msgid ""
 "Separate with commas. Typing only a keyword lists all favorite and recent "
 "projects; \"keyword name\" searches by project name."
-msgstr "用逗号分隔。单独输入关键词会列出全部收藏与最近项目；“关键词 项目名”只按项目名搜索。"
+msgstr ""
+"用逗号分隔。单独输入关键词会列出全部收藏与最近项目；“关键词 项目名”只按项目名"
+"搜索。"
 
-#: src/kcm_scrivener.cpp:245
+#: src/kcm_scrivener.cpp:266
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Maximum number of results:"
 msgstr "最多显示结果数："
 
-#: src/kcm_scrivener.cpp:249
+#: src/kcm_scrivener.cpp:270
+#, kde-format
 msgctxt "@title:group"
 msgid "File index (Baloo)"
 msgstr "文件索引（Baloo）"
 
-#: src/kcm_scrivener.cpp:252
+#: src/kcm_scrivener.cpp:273
+#, kde-format
 msgctxt "@option:check"
 msgid "Also search .scrivx projects in the Baloo file index"
 msgstr "同时搜索 Baloo 已索引的 .scrivx 项目"
 
-#: src/kcm_scrivener.cpp:257
+#: src/kcm_scrivener.cpp:278
+#, kde-format
 msgctxt "@item:valuesuffix short for seconds"
 msgid " s"
 msgstr " 秒"
 
-#: src/kcm_scrivener.cpp:258
+#: src/kcm_scrivener.cpp:279
+#, kde-format
 msgctxt "@item special spinbox value"
 msgid "No cache"
 msgstr "不缓存"
 
-#: src/kcm_scrivener.cpp:259
+#: src/kcm_scrivener.cpp:280
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Cache index results for:"
 msgstr "索引结果缓存时间："
 
-#: src/kcm_scrivener.cpp:264
+#: src/kcm_scrivener.cpp:285
+#, kde-format
 msgid ""
 "baloosearch was found. The index is only queried when a specific project "
 "name is typed."
 msgstr "已检测到 baloosearch。仅在输入具体项目名时才会查询索引。"
 
-#: src/kcm_scrivener.cpp:265
+#: src/kcm_scrivener.cpp:286
+#, kde-format
 msgid ""
 "baloosearch6 / baloosearch was not found. Install baloo first; without it "
 "this option has no effect."
-msgstr "未检测到 baloosearch6 / baloosearch，请先安装 baloo；未安装时此选项不会生效。"
+msgstr ""
+"未检测到 baloosearch6 / baloosearch，请先安装 baloo；未安装时此选项不会生效。"
 
-#: src/kcm_scrivener.cpp:269
+#: src/kcm_scrivener.cpp:290
+#, kde-format
 msgctxt "@title:group"
 msgid "Opening projects"
 msgstr "打开项目"
 
-#: src/kcm_scrivener.cpp:273
+#: src/kcm_scrivener.cpp:294
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Project file (.scrivx)"
 msgstr "项目文件（.scrivx）"
 
-#: src/kcm_scrivener.cpp:274
+#: src/kcm_scrivener.cpp:295
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Project folder (.scriv)"
 msgstr "项目目录（.scriv）"
 
-#: src/kcm_scrivener.cpp:275
+#: src/kcm_scrivener.cpp:296
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Target passed to Scrivener:"
 msgstr "传给 Scrivener 的目标："
 
-#: src/kcm_scrivener.cpp:279
+#: src/kcm_scrivener.cpp:297
+#, kde-format
+msgid "Scrivener running in Wine always receives the project file."
+msgstr "在 Wine 中运行的 Scrivener 始终接收项目文件。"
+
+#: src/kcm_scrivener.cpp:301
+#, kde-format
 msgid "Auto-detect (.desktop file or scrivener in PATH)"
 msgstr "自动检测（.desktop 文件或 PATH 中的 scrivener）"
 
-#: src/kcm_scrivener.cpp:280
+#: src/kcm_scrivener.cpp:302
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Scrivener command:"
 msgstr "Scrivener 命令："
 
-#: src/kcm_scrivener.cpp:284
+#: src/kcm_scrivener.cpp:306
+#, kde-format
 msgid "e.g. env QT_QPA_PLATFORM=xcb {cmd} {path}"
 msgstr "例如：env QT_QPA_PLATFORM=xcb {cmd} {path}"
 
-#: src/kcm_scrivener.cpp:285
+#: src/kcm_scrivener.cpp:307
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Custom launch command:"
 msgstr "自定义启动命令："
 
-#: src/kcm_scrivener.cpp:286
+#: src/kcm_scrivener.cpp:308
+#, kde-format
 msgid ""
 "Placeholders: {cmd} (the Scrivener command above), {path} (the target to "
-"open), {project} (the project folder). If empty, the Scrivener command is "
-"run directly; if none is available, xdg-open is used."
+"open; a Windows path when Scrivener runs in Wine), {unixpath} (the same "
+"target as a Linux path), {project} (the project folder). If empty, the "
+"Scrivener command is run directly; if none is available, xdg-open is used."
 msgstr ""
-"可用占位符：{cmd}（上面的 Scrivener 命令）、{path}（要打开的目标）、{project}（项目目录）。留空则直接运行 "
-"Scrivener 命令；都没有时回退到 xdg-open。"
+"占位符：{cmd}（上面的 Scrivener 命令）、{path}（要打开的目标；Scrivener 在 "
+"Wine 中运行时为 Windows 路径）、{unixpath}（同一目标的 Linux 路径）、"
+"{project}（项目文件夹）。留空则直接运行 Scrivener 命令；如果没有可用的命令，"
+"则使用 xdg-open。"
 
-#: src/kcm_scrivener.cpp:288
+#: src/kcm_scrivener.cpp:310
+#, kde-format
 msgctxt "@option:check"
 msgid "Offer a \"Show in file manager\" action on results"
 msgstr "在结果上提供“在文件管理器中显示”动作"
 
-#: src/kcm_scrivener.cpp:302
+#: src/kcm_scrivener.cpp:324
+#, kde-format
 msgctxt "@title:window"
 msgid "Select Scrivener Settings File"
 msgstr "选择 Scrivener 设置文件"
 
-#: src/kcm_scrivener.cpp:303
+#: src/kcm_scrivener.cpp:325
+#, kde-format
 msgid "Config files (*.conf *.ini);;All files (*)"
 msgstr "配置文件 (*.conf *.ini);;所有文件 (*)"
+
+#: src/kcm_scrivener.cpp:330
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Wine Prefix"
+msgstr "选择 Wine 前缀"
+
+#: src/kcm_scrivener.cpp:363
+#, kde-format
+msgid "No Wine registry (user.reg) found in %1."
+msgstr "在 %1 中找不到 Wine 注册表（user.reg）。"
+
+#: src/kcm_scrivener.cpp:365
+#, kde-format
+msgid "This prefix contains no Scrivener settings. Start Scrivener in it once."
+msgstr "此前缀中没有 Scrivener 设置。请先在其中启动一次 Scrivener。"
+
+#: src/kcm_scrivener.cpp:367
+#, kde-format
+msgid ""
+"Scrivener settings found. Wine may write changes to the registry file with a "
+"short delay."
+msgstr "已找到 Scrivener 设置。Wine 将更改写入注册表文件时可能稍有延迟。"

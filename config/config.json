@@ -1,5 +1,7 @@
 {
+  "settings_source": "file",
   "settings_file": "",
+  "wine_prefix": "",
   "scrivener_command": "",
   "open_target": "scrivx",
   "launch_command": "",

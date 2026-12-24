@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: scrivener-search-plugin 0.1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-21 10:12+0000\n"
+"POT-Creation-Date: 2026-12-25 05:25+0900\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -13,194 +13,294 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: src/krunnerplugin.cpp:407
+#: src/krunnerplugin.cpp:380
+#, kde-format
 msgid "Search Scrivener favorite and recent projects"
 msgstr ""
 
-#: src/krunnerplugin.cpp:408
+#: src/krunnerplugin.cpp:381
+#, kde-format
 msgid "Search Scrivener projects by name"
 msgstr ""
 
-#: src/krunnerplugin.cpp:438
+#: src/krunnerplugin.cpp:411
+#, kde-format
 msgctxt "@item search result source"
 msgid "★ Favorite"
 msgstr ""
 
-#: src/krunnerplugin.cpp:440
+#: src/krunnerplugin.cpp:413
+#, kde-format
 msgctxt "@item search result source"
 msgid "File index"
 msgstr ""
 
-#: src/krunnerplugin.cpp:441
+#: src/krunnerplugin.cpp:414
+#, kde-format
 msgctxt "@item search result source"
 msgid "Recent"
 msgstr ""
 
-#: src/krunnerplugin.cpp:443
-msgid "Scrivener Projects"
+#: src/krunnerplugin.cpp:419
+#, kde-format
+msgctxt "@title:group search results"
+msgid "Scrivener Favorites"
 msgstr ""
 
-#: src/krunnerplugin.cpp:450
+#: src/krunnerplugin.cpp:422
+#, kde-format
+msgctxt "@title:group search results"
+msgid "Scrivener File Index"
+msgstr ""
+
+#: src/krunnerplugin.cpp:425
+#, kde-format
+msgctxt "@title:group search results"
+msgid "Scrivener Recent"
+msgstr ""
+
+#: src/krunnerplugin.cpp:434
+#, kde-format
 msgid "Show in File Manager"
 msgstr ""
 
-#: src/kcm_scrivener.cpp:157
-msgid "Cannot write the config file: %1"
-msgstr ""
-
-#: src/kcm_scrivener.cpp:162
+#: src/kcm_scrivener.cpp:161
+#, kde-format
 msgid "Saving failed: %1"
 msgstr ""
 
-#: src/kcm_scrivener.cpp:211
+#: src/kcm_scrivener.cpp:212
+#, kde-format
 msgctxt "@title:group"
 msgid "Project sources"
 msgstr ""
 
+#: src/kcm_scrivener.cpp:217
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Scrivener settings file"
+msgstr ""
+
 #: src/kcm_scrivener.cpp:218
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Wine registry"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:219
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Read projects from:"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:225 src/kcm_scrivener.cpp:237
+#, kde-format
 msgctxt "@action:button"
 msgid "Browse…"
 msgstr ""
 
-#: src/kcm_scrivener.cpp:222
+#: src/kcm_scrivener.cpp:229
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Scrivener settings file:"
 msgstr ""
 
-#: src/kcm_scrivener.cpp:223
+#: src/kcm_scrivener.cpp:231
+#, kde-format
 msgid ""
 "Leave empty to use the default location. The FavoriteProjects and Recent "
 "entries of this file are read."
 msgstr ""
 
-#: src/kcm_scrivener.cpp:225
+#: src/kcm_scrivener.cpp:241
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Wine prefix:"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:246
+#, kde-format
 msgctxt "@option:check"
 msgid "Include favorite projects"
 msgstr ""
 
-#: src/kcm_scrivener.cpp:226
+#: src/kcm_scrivener.cpp:247
+#, kde-format
 msgctxt "@option:check"
 msgid "Include recent projects"
 msgstr ""
 
-#: src/kcm_scrivener.cpp:227
+#: src/kcm_scrivener.cpp:248
+#, kde-format
 msgctxt "@option:check"
 msgid "Show projects that no longer exist (broken paths)"
 msgstr ""
 
-#: src/kcm_scrivener.cpp:234
+#: src/kcm_scrivener.cpp:255
+#, kde-format
 msgctxt "@title:group"
 msgid "Search"
 msgstr ""
 
-#: src/kcm_scrivener.cpp:240
+#: src/kcm_scrivener.cpp:261
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Trigger keywords:"
 msgstr ""
 
-#: src/kcm_scrivener.cpp:241
+#: src/kcm_scrivener.cpp:262
+#, kde-format
 msgid ""
 "Separate with commas. Typing only a keyword lists all favorite and recent "
 "projects; \"keyword name\" searches by project name."
 msgstr ""
 
-#: src/kcm_scrivener.cpp:245
+#: src/kcm_scrivener.cpp:266
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Maximum number of results:"
 msgstr ""
 
-#: src/kcm_scrivener.cpp:249
+#: src/kcm_scrivener.cpp:270
+#, kde-format
 msgctxt "@title:group"
 msgid "File index (Baloo)"
 msgstr ""
 
-#: src/kcm_scrivener.cpp:252
+#: src/kcm_scrivener.cpp:273
+#, kde-format
 msgctxt "@option:check"
 msgid "Also search .scrivx projects in the Baloo file index"
 msgstr ""
 
-#: src/kcm_scrivener.cpp:257
+#: src/kcm_scrivener.cpp:278
+#, kde-format
 msgctxt "@item:valuesuffix short for seconds"
 msgid " s"
 msgstr ""
 
-#: src/kcm_scrivener.cpp:258
+#: src/kcm_scrivener.cpp:279
+#, kde-format
 msgctxt "@item special spinbox value"
 msgid "No cache"
 msgstr ""
 
-#: src/kcm_scrivener.cpp:259
+#: src/kcm_scrivener.cpp:280
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Cache index results for:"
 msgstr ""
 
-#: src/kcm_scrivener.cpp:264
+#: src/kcm_scrivener.cpp:285
+#, kde-format
 msgid ""
 "baloosearch was found. The index is only queried when a specific project "
 "name is typed."
 msgstr ""
 
-#: src/kcm_scrivener.cpp:265
+#: src/kcm_scrivener.cpp:286
+#, kde-format
 msgid ""
 "baloosearch6 / baloosearch was not found. Install baloo first; without it "
 "this option has no effect."
 msgstr ""
 
-#: src/kcm_scrivener.cpp:269
+#: src/kcm_scrivener.cpp:290
+#, kde-format
 msgctxt "@title:group"
 msgid "Opening projects"
 msgstr ""
 
-#: src/kcm_scrivener.cpp:273
+#: src/kcm_scrivener.cpp:294
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Project file (.scrivx)"
 msgstr ""
 
-#: src/kcm_scrivener.cpp:274
+#: src/kcm_scrivener.cpp:295
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Project folder (.scriv)"
 msgstr ""
 
-#: src/kcm_scrivener.cpp:275
+#: src/kcm_scrivener.cpp:296
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Target passed to Scrivener:"
 msgstr ""
 
-#: src/kcm_scrivener.cpp:279
+#: src/kcm_scrivener.cpp:297
+#, kde-format
+msgid "Scrivener running in Wine always receives the project file."
+msgstr ""
+
+#: src/kcm_scrivener.cpp:301
+#, kde-format
 msgid "Auto-detect (.desktop file or scrivener in PATH)"
 msgstr ""
 
-#: src/kcm_scrivener.cpp:280
+#: src/kcm_scrivener.cpp:302
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Scrivener command:"
 msgstr ""
 
-#: src/kcm_scrivener.cpp:284
+#: src/kcm_scrivener.cpp:306
+#, kde-format
 msgid "e.g. env QT_QPA_PLATFORM=xcb {cmd} {path}"
 msgstr ""
 
-#: src/kcm_scrivener.cpp:285
+#: src/kcm_scrivener.cpp:307
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Custom launch command:"
 msgstr ""
 
-#: src/kcm_scrivener.cpp:286
+#: src/kcm_scrivener.cpp:308
+#, kde-format
 msgid ""
 "Placeholders: {cmd} (the Scrivener command above), {path} (the target to "
-"open), {project} (the project folder). If empty, the Scrivener command is "
-"run directly; if none is available, xdg-open is used."
+"open; a Windows path when Scrivener runs in Wine), {unixpath} (the same "
+"target as a Linux path), {project} (the project folder). If empty, the "
+"Scrivener command is run directly; if none is available, xdg-open is used."
 msgstr ""
 
-#: src/kcm_scrivener.cpp:288
+#: src/kcm_scrivener.cpp:310
+#, kde-format
 msgctxt "@option:check"
 msgid "Offer a \"Show in file manager\" action on results"
 msgstr ""
 
-#: src/kcm_scrivener.cpp:302
+#: src/kcm_scrivener.cpp:324
+#, kde-format
 msgctxt "@title:window"
 msgid "Select Scrivener Settings File"
 msgstr ""
 
-#: src/kcm_scrivener.cpp:303
+#: src/kcm_scrivener.cpp:325
+#, kde-format
 msgid "Config files (*.conf *.ini);;All files (*)"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:330
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Wine Prefix"
+msgstr ""
+
+#: src/kcm_scrivener.cpp:363
+#, kde-format
+msgid "No Wine registry (user.reg) found in %1."
+msgstr ""
+
+#: src/kcm_scrivener.cpp:365
+#, kde-format
+msgid "This prefix contains no Scrivener settings. Start Scrivener in it once."
+msgstr ""
+
+#: src/kcm_scrivener.cpp:367
+#, kde-format
+msgid ""
+"Scrivener settings found. Wine may write changes to the registry file with a "
+"short delay."
 msgstr ""

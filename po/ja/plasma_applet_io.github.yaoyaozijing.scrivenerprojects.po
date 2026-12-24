@@ -1,0 +1,304 @@
+# Translations for the Scrivener Projects widget (MIT).
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: scrivener-search-plugin 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 05:56+0900\n"
+"PO-Revision-Date: 2026-12-25 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: Japanese\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: applet/package/contents/config/config.qml:5
+#, kde-format
+msgctxt "@title"
+msgid "General"
+msgstr "全般"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:41
+#, kde-format
+msgid "Saving failed: %1"
+msgstr "保存に失敗しました: %1"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:66
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Scrivener Settings File"
+msgstr "Scrivener 設定ファイルを選択"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:67
+#, kde-format
+msgid "Config files (*.conf *.ini)"
+msgstr "設定ファイル (*.conf *.ini)"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:67
+#, kde-format
+msgid "All files (*)"
+msgstr "すべてのファイル (*)"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:73
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Wine Prefix"
+msgstr "Wine プレフィックスを選択"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:94
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Show projects as:"
+msgstr "プロジェクトの表示:"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:95
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "List"
+msgstr "リスト"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:95
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Grid"
+msgstr "グリッド"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:102
+#, kde-format
+msgctxt "@title:group"
+msgid "Project sources"
+msgstr "プロジェクトの取得元"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:106
+#, kde-format
+msgid "The settings below are shared with the search in KRunner."
+msgstr "以下の設定は KRunner の検索と共通です。"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:111
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Read projects from:"
+msgstr "プロジェクトの読み込み元:"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:113
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Scrivener settings file"
+msgstr "Scrivener 設定ファイル"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:113
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Wine registry"
+msgstr "Wine レジストリ"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:117
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Scrivener settings file:"
+msgstr "Scrivener 設定ファイル:"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:129
+#: applet/package/contents/ui/ConfigGeneral.qml:147
+#, kde-format
+msgctxt "@action:button"
+msgid "Browse…"
+msgstr "参照…"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:135
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Wine prefix:"
+msgstr "Wine プレフィックス:"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:157
+#, kde-format
+msgid "No Wine registry (user.reg) found in %1."
+msgstr "%1 に Wine レジストリ (user.reg) が見つかりません。"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:159
+#, kde-format
+msgid "This prefix contains no Scrivener settings. Start Scrivener in it once."
+msgstr ""
+"このプレフィックスには Scrivener の設定がありません。一度 Scrivener を起動し"
+"てください。"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:161
+#, kde-format
+msgid ""
+"Scrivener settings found. Wine may write changes to the registry file with a "
+"short delay."
+msgstr ""
+"Scrivener の設定が見つかりました。Wine がレジストリファイルに変更を書き込むま"
+"で少し時間がかかる場合があります。"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:168
+#, kde-format
+msgctxt "@option:check"
+msgid "Include favorite projects"
+msgstr "お気に入りプロジェクトを含める"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:173
+#, kde-format
+msgctxt "@option:check"
+msgid "Include recent projects"
+msgstr "最近のプロジェクトを含める"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:178
+#, kde-format
+msgctxt "@option:check"
+msgid "Show projects that no longer exist (broken paths)"
+msgstr "存在しなくなったプロジェクトも表示する (パスが無効)"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:183
+#, kde-format
+msgctxt "@option:check"
+msgid "Include all projects in the file index (Baloo)"
+msgstr "ファイルインデックス (Baloo) のすべてのプロジェクトを含める"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:188
+#, kde-format
+msgid ""
+"baloosearch6 / baloosearch was not found. Install baloo first; without it "
+"this option has no effect."
+msgstr ""
+"baloosearch6 / baloosearch が見つかりません。先に baloo をインストールしてく"
+"ださい。未インストールの場合、このオプションは機能しません。"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:193
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Maximum number of search results:"
+msgstr "検索結果の最大数:"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:200
+#, kde-format
+msgctxt "@title:group"
+msgid "Opening projects"
+msgstr "プロジェクトを開く"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:205
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Target passed to Scrivener:"
+msgstr "Scrivener に渡す対象:"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:207
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Project file (.scrivx)"
+msgstr "プロジェクトファイル (.scrivx)"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:207
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Project folder (.scriv)"
+msgstr "プロジェクトフォルダー (.scriv)"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:211
+#, kde-format
+msgid "Scrivener running in Wine always receives the project file."
+msgstr "Wine で動作する Scrivener には常にプロジェクトファイルが渡されます。"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:216
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Scrivener command:"
+msgstr "Scrivener コマンド:"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:218
+#, kde-format
+msgid "Auto-detect (.desktop file or scrivener in PATH)"
+msgstr "自動検出 (.desktop ファイルまたは PATH 内の scrivener)"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:223
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Custom launch command:"
+msgstr "カスタム起動コマンド:"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:225
+#, kde-format
+msgid "e.g. env QT_QPA_PLATFORM=xcb {cmd} {path}"
+msgstr "例: env QT_QPA_PLATFORM=xcb {cmd} {path}"
+
+#: applet/package/contents/ui/ConfigGeneral.qml:229
+#, kde-format
+msgid ""
+"Placeholders: {cmd} (the Scrivener command above), {path} (the target to "
+"open; a Windows path when Scrivener runs in Wine), {unixpath} (the same "
+"target as a Linux path), {project} (the project folder). If empty, the "
+"Scrivener command is run directly; if none is available, xdg-open is used."
+msgstr ""
+"プレースホルダー: {cmd} (上記の Scrivener コマンド)、{path} (開く対象。"
+"Scrivener が Wine で動作する場合は Windows パス)、{unixpath} (同じ対象の "
+"Linux パス)、{project} (プロジェクトフォルダー)。空の場合は Scrivener コマン"
+"ドを直接実行し、利用できない場合は xdg-open を使用します。"
+
+#: applet/package/contents/ui/ProjectList.qml:88
+#, kde-format
+msgid "Search projects…"
+msgstr "プロジェクトを検索…"
+
+#: applet/package/contents/ui/ProjectList.qml:150
+#, kde-format
+msgctxt "@action:button"
+msgid "Show as List"
+msgstr "リストで表示"
+
+#: applet/package/contents/ui/ProjectList.qml:150
+#, kde-format
+msgctxt "@action:button"
+msgid "Show as Grid"
+msgstr "グリッドで表示"
+
+#: applet/package/contents/ui/ProjectList.qml:176
+#, kde-format
+msgid "No matching projects"
+msgstr "一致するプロジェクトがありません"
+
+#: applet/package/contents/ui/ProjectList.qml:176
+#, kde-format
+msgid "No projects found"
+msgstr "プロジェクトが見つかりません"
+
+#: applet/package/contents/ui/ProjectList.qml:177
+#, kde-format
+msgid "Check in the settings where projects are read from."
+msgstr "プロジェクトの読み込み元を設定で確認してください。"
+
+#: applet/package/contents/ui/ProjectList.qml:181
+#, kde-format
+msgctxt "@action:button"
+msgid "Configure…"
+msgstr "設定…"
+
+#: applet/package/contents/ui/ProjectList.qml:192
+#, kde-format
+msgid "Show in File Manager"
+msgstr "ファイルマネージャーで表示"
+
+#: applet/package/contents/ui/ProjectList.qml:226
+#, kde-format
+msgctxt "@title:group"
+msgid "Favorites"
+msgstr "お気に入り"
+
+#: applet/package/contents/ui/ProjectList.qml:228
+#, kde-format
+msgctxt "@title:group"
+msgid "Recent"
+msgstr "最近の項目"
+
+#: applet/package/contents/ui/ProjectList.qml:230
+#, kde-format
+msgctxt "@title:group"
+msgid "File Index"
+msgstr "ファイル索引"
+
+#: applet/package/contents/ui/main.qml:21
+#, kde-format
+msgid "Search and open Scrivener projects"
+msgstr "Scrivener プロジェクトを検索して開く"

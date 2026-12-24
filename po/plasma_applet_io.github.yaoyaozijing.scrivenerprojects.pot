@@ -1,0 +1,297 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the scrivener-search-plugin package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: scrivener-search-plugin\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 05:56+0900\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: applet/package/contents/config/config.qml:5
+#, kde-format
+msgctxt "@title"
+msgid "General"
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:41
+#, kde-format
+msgid "Saving failed: %1"
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:66
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Scrivener Settings File"
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:67
+#, kde-format
+msgid "Config files (*.conf *.ini)"
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:67
+#, kde-format
+msgid "All files (*)"
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:73
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Wine Prefix"
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:94
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Show projects as:"
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:95
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "List"
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:95
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Grid"
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:102
+#, kde-format
+msgctxt "@title:group"
+msgid "Project sources"
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:106
+#, kde-format
+msgid "The settings below are shared with the search in KRunner."
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:111
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Read projects from:"
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:113
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Scrivener settings file"
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:113
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Wine registry"
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:117
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Scrivener settings file:"
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:129
+#: applet/package/contents/ui/ConfigGeneral.qml:147
+#, kde-format
+msgctxt "@action:button"
+msgid "Browse…"
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:135
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Wine prefix:"
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:157
+#, kde-format
+msgid "No Wine registry (user.reg) found in %1."
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:159
+#, kde-format
+msgid "This prefix contains no Scrivener settings. Start Scrivener in it once."
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:161
+#, kde-format
+msgid ""
+"Scrivener settings found. Wine may write changes to the registry file with a "
+"short delay."
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:168
+#, kde-format
+msgctxt "@option:check"
+msgid "Include favorite projects"
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:173
+#, kde-format
+msgctxt "@option:check"
+msgid "Include recent projects"
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:178
+#, kde-format
+msgctxt "@option:check"
+msgid "Show projects that no longer exist (broken paths)"
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:183
+#, kde-format
+msgctxt "@option:check"
+msgid "Include all projects in the file index (Baloo)"
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:188
+#, kde-format
+msgid ""
+"baloosearch6 / baloosearch was not found. Install baloo first; without it "
+"this option has no effect."
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:193
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Maximum number of search results:"
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:200
+#, kde-format
+msgctxt "@title:group"
+msgid "Opening projects"
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:205
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Target passed to Scrivener:"
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:207
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Project file (.scrivx)"
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:207
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Project folder (.scriv)"
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:211
+#, kde-format
+msgid "Scrivener running in Wine always receives the project file."
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:216
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Scrivener command:"
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:218
+#, kde-format
+msgid "Auto-detect (.desktop file or scrivener in PATH)"
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:223
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Custom launch command:"
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:225
+#, kde-format
+msgid "e.g. env QT_QPA_PLATFORM=xcb {cmd} {path}"
+msgstr ""
+
+#: applet/package/contents/ui/ConfigGeneral.qml:229
+#, kde-format
+msgid ""
+"Placeholders: {cmd} (the Scrivener command above), {path} (the target to "
+"open; a Windows path when Scrivener runs in Wine), {unixpath} (the same "
+"target as a Linux path), {project} (the project folder). If empty, the "
+"Scrivener command is run directly; if none is available, xdg-open is used."
+msgstr ""
+
+#: applet/package/contents/ui/ProjectList.qml:88
+#, kde-format
+msgid "Search projects…"
+msgstr ""
+
+#: applet/package/contents/ui/ProjectList.qml:150
+#, kde-format
+msgctxt "@action:button"
+msgid "Show as List"
+msgstr ""
+
+#: applet/package/contents/ui/ProjectList.qml:150
+#, kde-format
+msgctxt "@action:button"
+msgid "Show as Grid"
+msgstr ""
+
+#: applet/package/contents/ui/ProjectList.qml:176
+#, kde-format
+msgid "No matching projects"
+msgstr ""
+
+#: applet/package/contents/ui/ProjectList.qml:176
+#, kde-format
+msgid "No projects found"
+msgstr ""
+
+#: applet/package/contents/ui/ProjectList.qml:177
+#, kde-format
+msgid "Check in the settings where projects are read from."
+msgstr ""
+
+#: applet/package/contents/ui/ProjectList.qml:181
+#, kde-format
+msgctxt "@action:button"
+msgid "Configure…"
+msgstr ""
+
+#: applet/package/contents/ui/ProjectList.qml:192
+#, kde-format
+msgid "Show in File Manager"
+msgstr ""
+
+#: applet/package/contents/ui/ProjectList.qml:226
+#, kde-format
+msgctxt "@title:group"
+msgid "Favorites"
+msgstr ""
+
+#: applet/package/contents/ui/ProjectList.qml:228
+#, kde-format
+msgctxt "@title:group"
+msgid "Recent"
+msgstr ""
+
+#: applet/package/contents/ui/ProjectList.qml:230
+#, kde-format
+msgctxt "@title:group"
+msgid "File Index"
+msgstr ""
+
+#: applet/package/contents/ui/main.qml:21
+#, kde-format
+msgid "Search and open Scrivener projects"
+msgstr ""

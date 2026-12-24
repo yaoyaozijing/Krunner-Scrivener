@@ -1,0 +1,22 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "yaoyaozijing"
+            }
+        ],
+        "Category": "Application Launchers",
+        "Description": "Search and open favorite and recent Scrivener projects",
+        "Description[ja]": "お気に入りと最近の Scrivener プロジェクトを検索して開く",
+        "Description[zh_CN]": "搜索并打开收藏和最近的 Scrivener 项目",
+        "Icon": "document-open-recent",
+        "Id": "io.github.yaoyaozijing.scrivenerprojects",
+        "License": "MIT",
+        "Name": "Scrivener Projects",
+        "Name[ja]": "Scrivener プロジェクト",
+        "Name[zh_CN]": "Scrivener 项目",
+        "Version": "0.2.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
