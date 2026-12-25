@@ -36,6 +36,10 @@ makepkg -si
 kquitapp6 krunner
 ```
 
+### KDE Store
+
+`store/package.sh` 生成 `store/krunner-scrivener.tar.gz`，用于上传到 KDE Store 的 App Runners 分类（只含 KRunner 插件，不含小部件）。从商店安装时，`install.sh` 会在终端中编译插件并安装到 `/usr`，`uninstall.sh` 负责删除。
+
 ### 从源码构建
 
 ```bash
@@ -43,6 +47,8 @@ cmake -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr
 cmake --build build
 sudo cmake --install build
 ```
+
+只构建 KRunner 插件：加上 `-DBUILD_APPLET=OFF`，此时不需要 `kirigami`、`libplasma` 和 `qt6-declarative`。
 
 依赖：`extra-cmake-modules`、`qt6-base`、`kcoreaddons`、`ki18n`、`kio`、`krunner`、`kcmutils`、`kirigami`、`libplasma`、`qt6-declarative`。
 

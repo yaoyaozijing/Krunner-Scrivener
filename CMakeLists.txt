@@ -4,6 +4,7 @@ project(scrivener_search_plugin VERSION 0.2.0 LANGUAGES CXX)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 option(BUILD_TESTING "Build the unit tests" OFF)
+option(BUILD_APPLET "Build the Plasma widget" ON)
 set(CMAKE_AUTOMOC ON)
 set(CMAKE_INCLUDE_CURRENT_DIR ON)
 
@@ -13,10 +14,13 @@ include(KDEInstallDirs)
 include(KDECMakeSettings)
 include(KDECompilerSettings NO_POLICY_SCOPE)
 
-find_package(Qt6 6.4 REQUIRED COMPONENTS Concurrent Core Gui Qml Widgets)
+find_package(Qt6 6.4 REQUIRED COMPONENTS Core Gui Widgets)
 find_package(KF6 6.0 REQUIRED COMPONENTS CoreAddons I18n KIO Runner KCMUtils)
-find_package(Plasma 6.0 REQUIRED)
-include(ECMQmlModule)
+if(BUILD_APPLET)
+    find_package(Qt6 6.4 REQUIRED COMPONENTS Concurrent Qml)
+    find_package(Plasma 6.0 REQUIRED)
+    include(ECMQmlModule)
+endif()
 
 # Finding and opening projects, shared by the runner and the widget.
 set(SEARCH_SOURCES
@@ -70,21 +74,23 @@ target_compile_options(kcm_krunner_scrivener PRIVATE
 )
 
 # Plasma widget: a QML module with the project list and the widget package itself.
-set(APPLET_ID io.github.yaoyaozijing.scrivenerprojects)
-ecm_add_qml_module(scrivenerprojectsplugin URI ${APPLET_ID} VERSION 1.0 GENERATE_PLUGIN_SOURCE)
-target_sources(scrivenerprojectsplugin PRIVATE
-    src/projectmodel.cpp src/projectmodel.h
-    src/searchconfig.cpp src/searchconfig.h
-    ${SEARCH_SOURCES})
-target_include_directories(scrivenerprojectsplugin PRIVATE src)
-target_link_libraries(scrivenerprojectsplugin PRIVATE
-    Qt6::Concurrent
-    Qt6::Gui
-    Qt6::Qml
-    KF6::KIOGui
-)
-ecm_finalize_qml_module(scrivenerprojectsplugin DESTINATION ${KDE_INSTALL_QMLDIR})
-plasma_install_package(applet/package ${APPLET_ID})
+if(BUILD_APPLET)
+    set(APPLET_ID io.github.yaoyaozijing.scrivenerprojects)
+    ecm_add_qml_module(scrivenerprojectsplugin URI ${APPLET_ID} VERSION 1.0 GENERATE_PLUGIN_SOURCE)
+    target_sources(scrivenerprojectsplugin PRIVATE
+        src/projectmodel.cpp src/projectmodel.h
+        src/searchconfig.cpp src/searchconfig.h
+        ${SEARCH_SOURCES})
+    target_include_directories(scrivenerprojectsplugin PRIVATE src)
+    target_link_libraries(scrivenerprojectsplugin PRIVATE
+        Qt6::Concurrent
+        Qt6::Gui
+        Qt6::Qml
+        KF6::KIOGui
+    )
+    ecm_finalize_qml_module(scrivenerprojectsplugin DESTINATION ${KDE_INSTALL_QMLDIR})
+    plasma_install_package(applet/package ${APPLET_ID})
+endif()
 
 # Both plugins share one gettext domain. Strings in the source are English
 # (the default); translations live in po/<lang>/scrivener_search.po.
@@ -107,7 +113,7 @@ install(FILES config/config.json
 # Unit tests: cmake -DBUILD_TESTING=ON, then run ctest.
 if(BUILD_TESTING)
     enable_testing()
-    find_package(Qt6 6.4 REQUIRED COMPONENTS Test)
+    find_package(Qt6 6.4 REQUIRED COMPONENTS Concurrent Qml Test)
     add_executable(launchertest tests/launchertest.cpp src/launcher.cpp src/winesupport.cpp)
     target_include_directories(launchertest PRIVATE src)
     target_link_libraries(launchertest PRIVATE Qt6::Core Qt6::Test)
